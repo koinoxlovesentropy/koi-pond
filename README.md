@@ -3,7 +3,7 @@
 It rains over a lantern-lit pond, and when it stops a firefly wakes the cat. A seamless loop
 where everything is drawn with text characters. Python, numpy and GLSL (moderngl), no 3D engine.
 
-<img src="preview.jpg" width="320" alt="koi-pond">
+<img src="cover.jpg" width="320" alt="koi-pond">
 
 Five koi each swim one lap per loop. The white flower on the far bank turns to glass in the
 rain and dries back to white. The cat looks at the firefly, blinks slowly and goes back to
